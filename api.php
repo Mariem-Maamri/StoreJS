@@ -2,7 +2,6 @@
 // ============================================================
 // php/api.php — Products, Search, Filter, Cart, Checkout
 // ============================================================
-
 session_start();
 require_once 'db.php';
 
